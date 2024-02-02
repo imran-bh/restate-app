@@ -1,0 +1,3 @@
+# restate-app
+
+Project repository.
